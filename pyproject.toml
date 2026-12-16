@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actoryx-campus-calculator"
+version = "1.0.0"
+requires-python = "==3.12.*"
+dependencies = ["fastapi[standard]>=0.115,<1"]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.fastapi]
+entrypoint = "main:app"
