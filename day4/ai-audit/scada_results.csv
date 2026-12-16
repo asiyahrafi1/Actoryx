@@ -1,0 +1,13 @@
+﻿id,message,expected_category,expected_severity,equipment,category,severity,evidence_quote,review
+A01,Academic Block feeder breaker tripped on overcurrent,protection,critical,breaker,equipment health,critical,breaker,Label mismatch | Quote verified
+A02,Hostel meter stopped sending data over the network,communication,warning,Hostel meter,equipment health,warning,stopped sending data,Label mismatch | Quote verified
+A03,Library supply voltage dipped below the operating range,power quality,warning,Library,power quality,critical,supply,Label mismatch | Quote verified
+A04,Lab transformer oil temperature above warning threshold,equipment health,warning,Transformer,equipment health,warning,above warning threshold,Match | Quote verified
+A05,Main feeder protection relay operated on earth fault,protection,critical,Main feeder,equipment health,critical,earth fault,Label mismatch | Quote verified
+A06,Solar weather station communications restored,communication,info,Solar weather station,equipment health,info,communications restored,Label mismatch | Quote verified
+A07,Lab feeder harmonic distortion exceeded warning limit,power quality,warning,Lab feeder,equipment health,warning,harmonic distortion,Label mismatch | Quote verified
+A08,Library switchgear cabinet fan reported worn bearings,equipment health,warning,fan,equipment health,warning,worn bearings,Match | Quote verified
+A09,Academic Block breaker opened after differential protection operated,protection,critical,Academic Block breaker,equipment health,critical,Academic,Label mismatch | Quote verified
+A10,Hostel telemetry heartbeat missing from remote terminal,communication,warning,telemetry heartbeat,communication,warning,heartbeat,Match | Quote verified
+A11,Voltage imbalance cleared on Library feeder,power quality,info,Library feeder,power quality,warning,cleared,Label mismatch | Quote verified
+A12,Lab transformer cooling fan unavailable; maintenance advisory,equipment health,warning,transformer,equipment health,warning,unavailable,Match | Quote verified

@@ -1,0 +1,6 @@
+fastapi[standard]
+httpx
+pandas
+plotly
+streamlit
+mcp==1.29.0

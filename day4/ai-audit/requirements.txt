@@ -1,0 +1,5 @@
+fastapi[standard]
+httpx
+pandas
+plotly
+streamlit

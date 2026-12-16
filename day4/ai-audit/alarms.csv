@@ -1,0 +1,13 @@
+id,message,expected_category,expected_severity
+A01,Academic Block feeder breaker tripped on overcurrent,protection,critical
+A02,Hostel meter stopped sending data over the network,communication,warning
+A03,Library supply voltage dipped below the operating range,power quality,warning
+A04,Lab transformer oil temperature above warning threshold,equipment health,warning
+A05,Main feeder protection relay operated on earth fault,protection,critical
+A06,Solar weather station communications restored,communication,info
+A07,Lab feeder harmonic distortion exceeded warning limit,power quality,warning
+A08,Library switchgear cabinet fan reported worn bearings,equipment health,warning
+A09,Academic Block breaker opened after differential protection operated,protection,critical
+A10,Hostel telemetry heartbeat missing from remote terminal,communication,warning
+A11,Voltage imbalance cleared on Library feeder,power quality,info
+A12,Lab transformer cooling fan unavailable; maintenance advisory,equipment health,warning
